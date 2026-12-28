@@ -33,3 +33,14 @@ outputs/schematic_progress.log
 # OS files
 Thumbs.db
 .DS_Store
+
+# Local simulator and regression artifacts
+xsim.dir/
+xsim.covdb/
+.Xil/
+*.pb
+__pycache__/
+regression.html
+transcript
+work/
+*.wlf

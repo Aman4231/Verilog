@@ -2,6 +2,18 @@
 
 Complete collection of **27 Verilog RTL designs** (adders, subtractors, combinational circuits, flip-flops, shift registers, and counters) with **26 self-contained testbenches**, **Vivado RTL Analysis schematics**, **VCD simulation waveforms**, and a **unified Terasic DE10-Lite (`10M50DAF484C7G`) top-level wrapper** that lets you switch between all 27 designs with a single flash.
 
+## Automated checks
+
+The [SystemVerilog smoke test](tb/logic_check.sv) checks the full adder, comparator and multiplexer across all eight three-bit input vectors. All 24 comparisons passed in ModelSim. The comparator uses two inputs, so each comparator pair appears twice. The remaining lab exercises retain their original testbenches.
+
+```sh
+vlib work
+vlog rtl/full_adder.v rtl/comparator.v rtl/mux2X1.v tb/logic_check.sv
+vsim -c work.logic_check -do "run -all; quit -f"
+```
+
+[Full portfolio regression](https://github.com/Aman4231/DE10_Lite_Portfolio/blob/main/RESULTS.md)
+
 ## Folder Structure
 
 ```text
