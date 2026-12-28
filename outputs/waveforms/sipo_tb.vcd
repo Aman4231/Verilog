@@ -1,0 +1,88 @@
+$date
+   Mon Dec 28 01:54:44 2026
+$end
+
+$version
+  2026.2
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module sipo_tb $end
+$var wire 4 ! data_out [3:0] $end
+$var reg 1 " clk $end
+$var reg 1 # rst $end
+$var reg 1 $ data_in $end
+$var integer 32 % i [31:0] $end
+$scope module DUT $end
+$var wire 1 & clk $end
+$var wire 1 ' rst $end
+$var wire 1 ( data_in $end
+$var wire 4 ! data_out [3:0] $end
+$var reg 4 ) temp [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+bx !
+0"
+0#
+0$
+b0 %
+0&
+0'
+0(
+bx )
+$end
+
+#5000
+bx0 !
+1"
+1&
+bx0 )
+
+#10000
+0"
+1$
+b1 %
+0&
+1(
+
+#15000
+bx01 !
+1"
+1&
+bx01 )
+
+#20000
+0"
+1#
+0$
+b10 %
+0&
+1'
+0(
+
+#25000
+b0 !
+1"
+1&
+b0 )
+
+#30000
+0"
+1$
+b11 %
+0&
+1(
+
+#35000
+1"
+1&
+
+#40000
+b100 %

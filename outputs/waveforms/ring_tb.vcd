@@ -1,0 +1,123 @@
+$date
+   Mon Dec 28 01:54:58 2026
+$end
+
+$version
+  2026.2
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module ring_tb $end
+$var wire 4 ! data_out [3:0] $end
+$var reg 1 " clk $end
+$var reg 1 # rst $end
+$var integer 32 $ i [31:0] $end
+$scope module DUT $end
+$var wire 1 % rst $end
+$var wire 1 & clk $end
+$var reg 4 ' data_out [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+bx !
+0"
+1#
+b0 $
+1%
+0&
+bx '
+$end
+
+#5000
+b1 !
+1"
+1&
+b1 '
+
+#10000
+0"
+0#
+b1 $
+0%
+0&
+
+#15000
+b1000 !
+1"
+1&
+b1000 '
+
+#20000
+0"
+b10 $
+0&
+
+#25000
+b100 !
+1"
+1&
+b100 '
+
+#30000
+0"
+b11 $
+0&
+
+#35000
+b10 !
+1"
+1&
+b10 '
+
+#40000
+0"
+b100 $
+0&
+
+#45000
+b1 !
+1"
+1&
+b1 '
+
+#50000
+0"
+b101 $
+0&
+
+#55000
+b1000 !
+1"
+1&
+b1000 '
+
+#60000
+0"
+b110 $
+0&
+
+#65000
+b100 !
+1"
+1&
+b100 '
+
+#70000
+0"
+b111 $
+0&
+
+#75000
+b10 !
+1"
+1&
+b10 '
+
+#80000
+b1000 $

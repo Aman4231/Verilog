@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 688 380"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>ripple_4bit</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="688" height="380" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h688v381h-688z" stroke="none" fill="#21222b" />
+<g stroke="white" stroke-width="3">
+<path d="M85 41l-7 7h-14v-14h14z" />
+<text x="60" y="41" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">a[3:0]</text>
+<path d="M85 71l-7 7h-14v-14h14z" />
+<text x="60" y="71" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">b[3:0]</text>
+</g>
+<g stroke="white">
+<path d="M85 101l-7 7h-14v-14h14z" />
+<text x="60" y="101" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">cin</text>
+<path d="M195 29h60v82h-60z" stroke="none" fill="#2e446d" />
+</g>
+<g stroke="#797f8e">
+<path d="M195 29h60v82h-60z" />
+</g>
+<g stroke="#797f8e" stroke-width="3">
+<path d="M206 34v12" />
+<path d="M200 40h12" />
+</g>
+<g stroke="#797f8e">
+<path d="M198 32h16v16h-16z" />
+<text x="225" y="27" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">fa0</text>
+<text x="225" y="113" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">full_adder</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M185 61h10" />
+<text x="193" y="60" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">a</text>
+<path d="M185 81h10" />
+<text x="193" y="80" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">b</text>
+<path d="M185 101h10" />
+<text x="193" y="100" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">cin</text>
+<path d="M265 61h-10" />
+<text x="257" y="60" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">cout</text>
+<path d="M265 81h-10" />
+<text x="257" y="80" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">sum</text>
+<path d="M205 61h-10" />
+<path d="M205 81h-10" />
+<path d="M205 101h-10" />
+<path d="M245 61h10" />
+<path d="M245 81h10" />
+<path d="M195 209h60v82h-60z" stroke="none" fill="#2e446d" />
+</g>
+<g stroke="#797f8e">
+<path d="M195 209h60v82h-60z" />
+</g>
+<g stroke="#797f8e" stroke-width="3">
+<path d="M206 214v12" />
+<path d="M200 220h12" />
+</g>
+<g stroke="#797f8e">
+<path d="M198 212h16v16h-16z" />
+<text x="225" y="207" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">fa2</text>
+<text x="225" y="293" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">full_adder</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M185 241h10" />
+<text x="193" y="240" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">a</text>
+<path d="M185 261h10" />
+<text x="193" y="260" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">b</text>
+<path d="M185 281h10" />
+<text x="193" y="280" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">cin</text>
+<path d="M265 241h-10" />
+<text x="257" y="240" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">cout</text>
+<path d="M265 261h-10" />
+<text x="257" y="260" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">sum</text>
+<path d="M205 241h-10" />
+<path d="M205 261h-10" />
+<path d="M205 281h-10" />
+<path d="M245 241h10" />
+<path d="M245 261h10" />
+<path d="M445 129h60v82h-60z" stroke="none" fill="#2e446d" />
+</g>
+<g stroke="#797f8e">
+<path d="M445 129h60v82h-60z" />
+</g>
+<g stroke="#797f8e" stroke-width="3">
+<path d="M456 134v12" />
+<path d="M450 140h12" />
+</g>
+<g stroke="#797f8e">
+<path d="M448 132h16v16h-16z" />
+<text x="475" y="127" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">fa1</text>
+<text x="475" y="213" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">full_adder</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M435 161h10" />
+<text x="443" y="160" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">a</text>
+<path d="M435 181h10" />
+<text x="443" y="180" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">b</text>
+<path d="M435 201h10" />
+<text x="443" y="200" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">cin</text>
+<path d="M515 161h-10" />
+<text x="507" y="160" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">cout</text>
+<path d="M515 181h-10" />
+<text x="507" y="180" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">sum</text>
+<path d="M455 161h-10" />
+<path d="M455 181h-10" />
+<path d="M455 201h-10" />
+<path d="M495 161h10" />
+<path d="M495 181h10" />
+<path d="M445 269h60v82h-60z" stroke="none" fill="#2e446d" />
+</g>
+<g stroke="#797f8e">
+<path d="M445 269h60v82h-60z" />
+</g>
+<g stroke="#797f8e" stroke-width="3">
+<path d="M456 274v12" />
+<path d="M450 280h12" />
+</g>
+<g stroke="#797f8e">
+<path d="M448 272h16v16h-16z" />
+<text x="475" y="267" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">fa3</text>
+<text x="475" y="353" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">full_adder</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M435 301h10" />
+<text x="443" y="300" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">a</text>
+<path d="M435 321h10" />
+<text x="443" y="320" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">b</text>
+<path d="M435 341h10" />
+<text x="443" y="340" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">cin</text>
+<path d="M515 301h-10" />
+<text x="507" y="300" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">cout</text>
+<path d="M515 321h-10" />
+<text x="507" y="320" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">sum</text>
+<path d="M455 301h-10" />
+<path d="M455 321h-10" />
+<path d="M455 341h-10" />
+<path d="M495 301h10" />
+<path d="M495 321h10" />
+</g>
+<g stroke="white" stroke-width="3">
+<path d="M585 181v-7h14l7 7l-7 7h-14z" />
+<text x="610" y="181" fill="#f7f8f9" stroke-width="0" dy="4.4">sum[3:0]</text>
+</g>
+<g stroke="white">
+<path d="M585 301v-7h14l7 7l-7 7h-14z" />
+<text x="610" y="301" fill="#f7f8f9" stroke-width="0" dy="4.4">cout</text>
+</g>
+<g stroke="#009633" stroke-width="3">
+<path d="M85 41h40v203" />
+<path d="M125 161h270" />
+<path d="M122 158h7v7h-7z" stroke="none" fill="#009633" />
+<path d="M395 158v146" />
+</g>
+<g>
+<path d="M125 61h60" />
+<path d="M395 161h40" />
+<path d="M395 301h40" />
+<path d="M125 241h60" />
+</g>
+<g stroke="white" stroke-width="3">
+<path d="M394 156v10l11 -5" stroke="none" fill="white" />
+<path d="M394 296v10l11 -5" stroke="none" fill="white" />
+<path d="M124 56v10l11 -5" stroke="none" fill="white" />
+<path d="M124 236v10l11 -5" stroke="none" fill="white" />
+</g>
+<g stroke="#009633" stroke-width="3">
+<path d="M85 71h20v193" />
+<path d="M105 181h250" />
+<path d="M102 178h7v7h-7z" stroke="none" fill="#009633" />
+<path d="M355 178v146" />
+</g>
+<g>
+<path d="M105 81h80" />
+<path d="M355 181h80" />
+<path d="M355 321h80" />
+<path d="M105 261h80" />
+</g>
+<g stroke="white" stroke-width="3">
+<path d="M354 176v10l11 -5" stroke="none" fill="white" />
+<path d="M354 316v10l11 -5" stroke="none" fill="white" />
+<path d="M104 76v10l11 -5" stroke="none" fill="white" />
+<path d="M104 256v10l11 -5" stroke="none" fill="white" />
+</g>
+<g stroke="#009633" stroke-width="3">
+<path d="M335 78v186" />
+<path d="M335 241h230" />
+<path d="M562 238h7v7h-7z" stroke="none" fill="#009633" />
+<path d="M332 238h7v7h-7z" stroke="none" fill="#009633" />
+<path d="M565 178v146" />
+<path d="M565 181h20" />
+</g>
+<g>
+<path d="M265 81h70" />
+<path d="M515 321h50" />
+<path d="M265 261h70" />
+<path d="M515 181h50" />
+</g>
+<g stroke="white" stroke-width="3">
+<path d="M567 176v10l-12 -5" stroke="none" fill="white" />
+<path d="M567 316v10l-12 -5" stroke="none" fill="white" />
+<path d="M337 76v10l-12 -5" stroke="none" fill="white" />
+<path d="M337 256v10l-12 -5" stroke="none" fill="white" />
+</g>
+<g>
+<path d="M85 101h100" />
+<path d="M515 301h70" />
+<path d="M265 61h110v140h60" />
+<path d="M185 281h-40v-140h210v-40h210v60h-50" />
+<path d="M265 241h50v100h120" />
+</g>
+</g>
+</svg>

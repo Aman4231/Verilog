@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 306 278"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>comparator</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="306" height="278" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h306v279h-306z" stroke="none" fill="#21222b" />
+<g stroke="white">
+<path d="M58 39l-7 7h-14v-14h14z" />
+<text x="33" y="39" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">a</text>
+<path d="M58 69l-7 7h-14v-14h14z" />
+<text x="33" y="69" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">b</text>
+<circle cx="168" cy="49" r="20" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<circle cx="168" cy="49" r="20" />
+<path d="M148 39l2 1" />
+<path d="M148 59l2 -1" />
+<path d="M188 49" />
+<text x="168" y="49" fill="#797f8e" stroke-width="0" text-anchor="middle" dy="4.4">=</text>
+<text x="163" y="27" fill="#f7f8f9" stroke-width="0" dy="-1.6">e_i</text>
+<text x="163" y="71" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_EQ</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M138 39h10" />
+<text x="146" y="38" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M138 59h10" />
+<text x="146" y="58" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M198 49h-10" />
+<text x="190" y="48" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<circle cx="168" cy="139" r="20" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<circle cx="168" cy="139" r="20" />
+<path d="M148 129l2 1" />
+<path d="M148 149l2 -1" />
+<path d="M188 139" />
+<text x="168" y="139" fill="#797f8e" stroke-width="0" text-anchor="middle" dy="4.4">&gt;</text>
+<text x="163" y="117" fill="#f7f8f9" stroke-width="0" dy="-1.6">g_i</text>
+<text x="163" y="161" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_GT</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M138 129h10" />
+<text x="146" y="128" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M138 149h10" />
+<text x="146" y="148" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M198 139h-10" />
+<text x="190" y="138" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<circle cx="168" cy="229" r="20" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<circle cx="168" cy="229" r="20" />
+<path d="M148 219l2 1" />
+<path d="M148 239l2 -1" />
+<path d="M188 229" />
+<text x="168" y="229" fill="#797f8e" stroke-width="0" text-anchor="middle" dy="4.4">&lt;</text>
+<text x="163" y="207" fill="#f7f8f9" stroke-width="0" dy="-1.6">l_i</text>
+<text x="163" y="251" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_LT</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M138 219h10" />
+<text x="146" y="218" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M138 239h10" />
+<text x="146" y="238" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M198 229h-10" />
+<text x="190" y="228" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+</g>
+<g stroke="white">
+<path d="M248 49v-7h14l7 7l-7 7h-14z" />
+<text x="273" y="49" fill="#f7f8f9" stroke-width="0" dy="4.4">e</text>
+<path d="M248 139v-7h14l7 7l-7 7h-14z" />
+<text x="273" y="139" fill="#f7f8f9" stroke-width="0" dy="4.4">g</text>
+<path d="M248 229v-7h14l7 7l-7 7h-14z" />
+<text x="273" y="229" fill="#f7f8f9" stroke-width="0" dy="4.4">l</text>
+</g>
+<g>
+<path d="M58 39h20v180h60" />
+<path d="M78 39h60" />
+<path d="M78 129h60" />
+<path d="M76 37h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M76 127h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M138 59h-40v180h40" />
+<path d="M58 69h40" />
+<path d="M98 149h40" />
+<path d="M96 67h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M96 147h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M198 49h50" />
+<path d="M198 139h50" />
+<path d="M198 229h50" />
+</g>
+</g>
+</svg>

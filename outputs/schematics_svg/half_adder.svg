@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 326 156"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>half_adder</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="326" height="156" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h326v157h-326z" stroke="none" fill="#21222b" />
+<g stroke="white">
+<path d="M58 33l-7 7h-14v-14h14z" />
+<text x="33" y="33" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">a</text>
+<path d="M58 63l-7 7h-14v-14h14z" />
+<text x="33" y="63" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">b</text>
+<path d="M148 43v15h25h3l3 -1l2 -1l2 -2l3 -3l1 -2l1 -3v-3v-3l-1 -3l-1 -2l-2 -2l-3 -3l-2 -1l-3 -1h-3h-25z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M148 43v15h25" />
+<path d="M173,58 A15,15 -3.14159 1,0 173,28" />
+<path d="M173 28h-25v15" />
+<text x="150" y="27" fill="#f7f8f9" stroke-width="0" dy="-1.6">cout_i</text>
+<text x="150" y="59" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_AND</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M138 33h10" />
+<text x="147" y="32" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M138 53h10" />
+<text x="147" y="52" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M198 43h-10" />
+<text x="189" y="42" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<path d="M153 98l2 2l2 3l1 2l1 3l1 3v4l-1 3l-1 3l-1 2l-2 3l-2 2h10h3l3 -1l3 -1l2 -1l3 -1l3 -2l2 -2l2 -2l2 -2l2 -3l-2 -3l-2 -2l-2 -2l-2 -2l-3 -2l-3 -1l-2 -1l-3 -1l-3 -1h-3z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M148,98 A19.5714,19.5714 1.74651 0,1 148,128" />
+<path d="M153,98 A19.5714,19.5714 1.74651 0,1 153,128" />
+<path d="M153 128h10" />
+<path d="M163,128 A32.596,32.596 -0.927295 0,0 188,113" />
+<path d="M188,113 A32.596,32.596 -0.927295 0,0 163,98" />
+<path d="M163 98h-10" />
+<text x="150" y="97" fill="#f7f8f9" stroke-width="0" dy="-1.6">sum_i</text>
+<text x="150" y="129" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_XOR</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M138 103h14" />
+<text x="147" y="102" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M138 123h14" />
+<text x="147" y="122" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M198 113h-10" />
+<text x="189" y="112" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+</g>
+<g stroke="white">
+<path d="M248 43v-7h14l7 7l-7 7h-14z" />
+<text x="273" y="43" fill="#f7f8f9" stroke-width="0" dy="4.4">cout</text>
+<path d="M248 113v-7h14l7 7l-7 7h-14z" />
+<text x="273" y="113" fill="#f7f8f9" stroke-width="0" dy="4.4">sum</text>
+</g>
+<g>
+<path d="M58 33h20v70h60" />
+<path d="M78 33h60" />
+<path d="M76 31h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M138 53h-40v70h40" />
+<path d="M58 63h40" />
+<path d="M96 61h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M198 43h50" />
+<path d="M198 113h50" />
+</g>
+</g>
+</svg>

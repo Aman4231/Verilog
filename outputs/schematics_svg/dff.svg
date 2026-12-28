@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 265 118"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>dff</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="265" height="118" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h264v119h-264z" stroke="none" fill="#21222b" />
+<g stroke="white">
+<path d="M67 39l-7 7h-14v-14h14z" />
+<text x="42" y="39" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">clk</text>
+<path d="M67 69l-7 7h-14v-14h14z" />
+<text x="42" y="69" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">d</text>
+<path d="M117 29h60v60h-60z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M117 29h60v60h-60z" />
+<path d="M117 52l7 -3l-7 -3" />
+<text x="147" y="27" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">q_reg</text>
+<text x="147" y="91" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">RTL_REG</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M107 49h10" />
+<text x="126" y="49" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">C</text>
+<path d="M107 69h10" />
+<text x="119" y="69" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">D</text>
+<path d="M187 59h-10" />
+<text x="175" y="59" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">Q</text>
+</g>
+<g stroke="white">
+<path d="M207 59v-7h14l7 7l-7 7h-14z" />
+<text x="232" y="59" fill="#f7f8f9" stroke-width="0" dy="4.4">q</text>
+</g>
+<g>
+<path d="M67 39h20v10h20" />
+<path d="M67 69h40" />
+<path d="M187 59h20" />
+</g>
+</g>
+</svg>

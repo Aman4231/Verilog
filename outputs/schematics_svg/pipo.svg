@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 504 149"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>pipo</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="504" height="149" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h504v150h-504z" stroke="none" fill="#21222b" />
+<g stroke="white">
+<path d="M122 18l-7 7h-14v-14h14z" />
+<text x="97" y="18" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">rst</text>
+<path d="M122 58l-7 7h-14v-14h14z" />
+<text x="97" y="58" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">clk</text>
+</g>
+<g stroke="white" stroke-width="3">
+<path d="M122 88l-7 7h-14v-14h14z" />
+<text x="97" y="88" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">data_in[3:0]</text>
+<path d="M204 60h60v60h-60z" stroke="none" fill="#351f47" />
+</g>
+<g stroke="#797f8e">
+<path d="M204 60h60v60h-60z" />
+<path d="M200 56h60v60h-60z" stroke="none" fill="#3e2553" />
+<path d="M200 56h60v60h-60z" />
+<path d="M196 52h60v60h-60z" stroke="none" fill="#472a5f" />
+<path d="M196 52h60v60h-60z" />
+<path d="M192 48h60v60h-60z" stroke="none" fill="#50306c" />
+<path d="M192 48h60v60h-60z" />
+<path d="M192 71l7 -3l-7 -3" />
+<text x="222" y="46" fill="#f7f8f9" stroke-width="0" dy="-1.6">data_out_reg[3:0]</text>
+<text x="222" y="122" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">RTL_REG_SYNC</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M182 68h10" />
+<text x="201" y="68" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">C</text>
+</g>
+<g stroke="#f7f8f9" stroke-width="3">
+<path d="M182 88h10" />
+<text x="194" y="88" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">D</text>
+<path d="M262 78h-10" />
+<text x="250" y="78" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">Q</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M212 38v10" />
+<text x="209" y="50" fill="#f7f8f9" stroke-width="0" font-size="10" dy="8">RST</text>
+</g>
+<g stroke="white" stroke-width="3">
+<path d="M372 78v-7h14l7 7l-7 7h-14z" />
+<text x="397" y="78" fill="#f7f8f9" stroke-width="0" dy="4.4">data_out[3:0]</text>
+</g>
+<g stroke="#009633" stroke-width="3">
+<path d="M122 88h60" />
+<path d="M262 78h110" />
+</g>
+<g>
+<path d="M122 58h20v10h40" />
+<path d="M122 18h90v20" />
+</g>
+</g>
+</svg>

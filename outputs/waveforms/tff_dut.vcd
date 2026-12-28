@@ -1,0 +1,53 @@
+$date
+   Mon Dec 28 01:54:26 2026
+$end
+
+$version
+  2026.2
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module tff_dut $end
+$var wire 1 ! q $end
+$var reg 1 " t $end
+$var reg 1 # clk $end
+$var integer 32 $ i [31:0] $end
+$scope module DUT $end
+$var wire 1 % clk $end
+$var wire 1 & t $end
+$var reg 1 ' q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+x!
+0"
+0#
+b0 $
+0%
+0&
+x'
+$end
+
+#5000
+1#
+1%
+
+#10000
+1"
+0#
+b1 $
+0%
+1&
+
+#15000
+1#
+1%
+
+#20000
+b10 $

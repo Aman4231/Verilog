@@ -1,0 +1,69 @@
+$date
+   Mon Dec 28 01:54:03 2026
+$end
+
+$version
+  2026.2
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module decoder2x4_tb $end
+$var reg 1 ! d1 $end
+$var reg 1 " d2 $end
+$var wire 1 # y1 $end
+$var wire 1 $ y2 $end
+$var wire 1 % y3 $end
+$var wire 1 & y4 $end
+$var integer 32 ' i [31:0] $end
+$scope module DUT $end
+$var wire 1 ( d1 $end
+$var wire 1 ) d2 $end
+$var wire 1 # y1 $end
+$var wire 1 $ y2 $end
+$var wire 1 % y3 $end
+$var wire 1 & y4 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+0"
+1#
+0$
+0%
+0&
+b0 '
+0(
+0)
+$end
+
+#10000
+1"
+0#
+1$
+b1 '
+1)
+
+#20000
+1!
+0"
+0$
+1%
+b10 '
+1(
+0)
+
+#30000
+1"
+0%
+1&
+b11 '
+1)
+
+#40000
+b100 '

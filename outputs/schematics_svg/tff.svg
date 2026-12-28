@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 425 161"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>tff</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="425" height="161" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h424v162h-424z" stroke="none" fill="#21222b" />
+<g stroke="white">
+<path d="M67 50l-7 7h-14v-14h14z" />
+<text x="42" y="50" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">clk</text>
+<path d="M67 80l-7 7h-14v-14h14z" />
+<text x="42" y="80" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">t</text>
+<circle cx="171" cy="120" r="4" stroke="none" fill="#50306c" />
+<path d="M137 120v-12l30 12l-30 12z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<circle cx="171" cy="120" r="4" />
+<path d="M137 120v-12l30 12l-30 12z" />
+<text x="139" y="106" fill="#f7f8f9" stroke-width="0" dy="-1.6">q0_i</text>
+<text x="139" y="134" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_INV</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M127 120h10" />
+<text x="135" y="119" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M187 120h-12" />
+<text x="177" y="119" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<path d="M257 40h60v80h-60z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M257 40h60v80h-60z" />
+<path d="M257 63l7 -3l-7 -3" />
+<text x="287" y="38" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">q_reg</text>
+<text x="287" y="122" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">RTL_REG</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M247 60h10" />
+<text x="266" y="60" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">C</text>
+<path d="M247 80h10" />
+<text x="259" y="80" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">CE</text>
+<path d="M247 100h10" />
+<text x="259" y="100" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">D</text>
+<path d="M327 80h-10" />
+<text x="315" y="80" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">Q</text>
+</g>
+<g stroke="white">
+<path d="M367 20v-7h14l7 7l-7 7h-14z" />
+<text x="392" y="20" fill="#f7f8f9" stroke-width="0" dy="4.4">q</text>
+</g>
+<g>
+<path d="M67 50h160v10h20" />
+<path d="M127 120h-40v-110h260v70h-20" />
+<path d="M347 20h20" />
+<path d="M345 18h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M187 120h40v-20h20" />
+<path d="M67 80h180" />
+</g>
+</g>
+</svg>

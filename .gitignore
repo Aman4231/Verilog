@@ -1,0 +1,35 @@
+# Quartus Prime generated files
+fpga/de10_lite/db/
+fpga/de10_lite/incremental_db/
+fpga/de10_lite/output_files/
+fpga/de10_lite/simulation/
+fpga/de10_lite/*.qws
+fpga/de10_lite/*.rpt
+fpga/de10_lite/*.summary
+fpga/de10_lite/*.jdi
+fpga/de10_lite/*.sld
+fpga/de10_lite/*.sof
+fpga/de10_lite/*.pof
+fpga/de10_lite/*.smsg
+fpga/de10_lite/*.pin
+fpga/de10_lite/*.done
+
+# Vivado generated files
+*.sim/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+
+# Draft / scratch files
+*.txt
+outputs/schematic_progress.log
+
+# OS files
+Thumbs.db
+.DS_Store

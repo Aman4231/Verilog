@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 305 278"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>priority_encoder4x2</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="305" height="278" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h304v279h-304z" stroke="none" fill="#21222b" />
+<g stroke="white">
+<path d="M66 49l-7 7h-14v-14h14z" />
+<text x="41" y="49" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">d1</text>
+<path d="M66 79l-7 7h-14v-14h14z" />
+<text x="41" y="79" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">d2</text>
+<path d="M66 109l-7 7h-14v-14h14z" />
+<text x="41" y="109" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">d3</text>
+<path d="M66 139l-7 7h-14v-14h14z" />
+<text x="41" y="139" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">d4</text>
+<path d="M116 29h80v40h-80z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M116 29h80v40h-80z" />
+<text x="156" y="27" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">valid_i</text>
+<text x="156" y="71" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">RTL_ROM</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M206 49h-10" />
+<text x="194" y="49" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">O</text>
+</g>
+<g stroke="#f7f8f9" stroke-width="3">
+<path d="M106 49h10" />
+<text x="118" y="49" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">A[3:0]</text>
+<path d="M116 119h80v40h-80z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M116 119h80v40h-80z" />
+<text x="156" y="117" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">y1_i</text>
+<text x="156" y="161" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">RTL_ROM</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M206 139h-10" />
+<text x="194" y="139" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">O</text>
+</g>
+<g stroke="#f7f8f9" stroke-width="3">
+<path d="M106 139h10" />
+<text x="118" y="139" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">A[3:0]</text>
+<path d="M116 209h80v40h-80z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M116 209h80v40h-80z" />
+<text x="156" y="207" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="-1.6">y2_i</text>
+<text x="156" y="251" fill="#f7f8f9" stroke-width="0" text-anchor="middle" dy="9.6">RTL_ROM</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M206 229h-10" />
+<text x="194" y="229" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">O</text>
+</g>
+<g stroke="#f7f8f9" stroke-width="3">
+<path d="M106 229h10" />
+<text x="118" y="229" fill="#f7f8f9" stroke-width="0" font-size="10" dy="3.66667">A[3:0]</text>
+</g>
+<g stroke="white">
+<path d="M226 49v-7h14l7 7l-7 7h-14z" />
+<text x="251" y="49" fill="#f7f8f9" stroke-width="0" dy="4.4">valid</text>
+<path d="M226 139v-7h14l7 7l-7 7h-14z" />
+<text x="251" y="139" fill="#f7f8f9" stroke-width="0" dy="4.4">y1</text>
+<path d="M226 229v-7h14l7 7l-7 7h-14z" />
+<text x="251" y="229" fill="#f7f8f9" stroke-width="0" dy="4.4">y2</text>
+</g>
+<g stroke="#009633" stroke-width="3">
+<path d="M86 46v183h20" />
+<path d="M86 49h20" />
+<path d="M86 139h20" />
+</g>
+<g>
+<path d="M66 49h20" />
+<path d="M66 79h20" />
+<path d="M66 109h20" />
+<path d="M66 139h20" />
+</g>
+<g stroke="white" stroke-width="3">
+<path d="M88 44v10l-12 -5" stroke="none" fill="white" />
+<path d="M88 74v10l-12 -5" stroke="none" fill="white" />
+<path d="M88 104v10l-12 -5" stroke="none" fill="white" />
+<path d="M88 134v10l-12 -5" stroke="none" fill="white" />
+</g>
+<g>
+<path d="M206 49h20" />
+<path d="M206 139h20" />
+<path d="M206 229h20" />
+</g>
+</g>
+</svg>

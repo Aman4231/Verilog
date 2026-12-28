@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 500 296"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>decoder2x4</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="500" height="296" />
+</clipPath>
+<g stroke="#628d30"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h500v297h-500z" stroke="none" fill="#21222b" />
+<g stroke="white">
+<path d="M66 103l-7 7h-14v-14h14z" />
+<text x="41" y="103" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">d1</text>
+<path d="M66 183l-7 7h-14v-14h14z" />
+<text x="41" y="183" fill="#f7f8f9" stroke-width="0" text-anchor="end" dy="4.4">d2</text>
+<circle cx="170" cy="103" r="4" stroke="none" fill="#50306c" />
+<path d="M136 103v-12l30 12l-30 12z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<circle cx="170" cy="103" r="4" />
+<path d="M136 103v-12l30 12l-30 12z" />
+<text x="138" y="89" fill="#f7f8f9" stroke-width="0" dy="-1.6">y10_i</text>
+<text x="138" y="117" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_INV</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M126 103h10" />
+<text x="134" y="102" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M186 103h-12" />
+<text x="176" y="102" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<circle cx="170" cy="183" r="4" stroke="none" fill="#50306c" />
+<path d="M136 183v-12l30 12l-30 12z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<circle cx="170" cy="183" r="4" />
+<path d="M136 183v-12l30 12l-30 12z" />
+<text x="138" y="169" fill="#f7f8f9" stroke-width="0" dy="-1.6">y10_i__0</text>
+<text x="138" y="197" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_INV</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M126 183h10" />
+<text x="134" y="182" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M186 183h-12" />
+<text x="176" y="182" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<path d="M336 43v15h25h3l3 -1l2 -1l2 -2l3 -3l1 -2l1 -3v-3v-3l-1 -3l-1 -2l-2 -2l-3 -3l-2 -1l-3 -1h-3h-25z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M336 43v15h25" />
+<path d="M361,58 A15,15 -3.14159 1,0 361,28" />
+<path d="M361 28h-25v15" />
+<text x="338" y="27" fill="#f7f8f9" stroke-width="0" dy="-1.6">y1_i</text>
+<text x="338" y="59" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_AND</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M326 33h10" />
+<text x="335" y="32" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M326 53h10" />
+<text x="335" y="52" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M386 43h-10" />
+<text x="377" y="42" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<path d="M336 113v15h25h3l3 -1l2 -1l2 -2l3 -3l1 -2l1 -3v-3v-3l-1 -3l-1 -2l-2 -2l-3 -3l-2 -1l-3 -1h-3h-25z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M336 113v15h25" />
+<path d="M361,128 A15,15 -3.14159 1,0 361,98" />
+<path d="M361 98h-25v15" />
+<text x="338" y="97" fill="#f7f8f9" stroke-width="0" dy="-1.6">y2_i</text>
+<text x="338" y="129" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_AND</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M326 103h10" />
+<text x="335" y="102" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M326 123h10" />
+<text x="335" y="122" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M386 113h-10" />
+<text x="377" y="112" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<path d="M336 183v15h25h3l3 -1l2 -1l2 -2l3 -3l1 -2l1 -3v-3v-3l-1 -3l-1 -2l-2 -2l-3 -3l-2 -1l-3 -1h-3h-25z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M336 183v15h25" />
+<path d="M361,198 A15,15 -3.14159 1,0 361,168" />
+<path d="M361 168h-25v15" />
+<text x="338" y="167" fill="#f7f8f9" stroke-width="0" dy="-1.6">y3_i</text>
+<text x="338" y="199" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_AND</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M326 173h10" />
+<text x="335" y="172" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M326 193h10" />
+<text x="335" y="192" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M386 183h-10" />
+<text x="377" y="182" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+<path d="M336 253v15h25h3l3 -1l2 -1l2 -2l3 -3l1 -2l1 -3v-3v-3l-1 -3l-1 -2l-2 -2l-3 -3l-2 -1l-3 -1h-3h-25z" stroke="none" fill="#50306c" />
+</g>
+<g stroke="#797f8e">
+<path d="M336 253v15h25" />
+<path d="M361,268 A15,15 -3.14159 1,0 361,238" />
+<path d="M361 238h-25v15" />
+<text x="338" y="237" fill="#f7f8f9" stroke-width="0" dy="-1.6">y4_i</text>
+<text x="338" y="269" fill="#f7f8f9" stroke-width="0" dy="9.6">RTL_AND</text>
+</g>
+<g stroke="#f7f8f9">
+<path d="M326 243h10" />
+<text x="335" y="242" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I0</text>
+<path d="M326 263h10" />
+<text x="335" y="262" fill="#f7f8f9" stroke-width="0" font-size="10" text-anchor="end" dy="-1.33333">I1</text>
+<path d="M386 253h-10" />
+<text x="377" y="252" fill="#f7f8f9" stroke-width="0" font-size="10" dy="-1.33333">O</text>
+</g>
+<g stroke="white">
+<path d="M436 43v-7h14l7 7l-7 7h-14z" />
+<text x="461" y="43" fill="#f7f8f9" stroke-width="0" dy="4.4">y1</text>
+<path d="M436 113v-7h14l7 7l-7 7h-14z" />
+<text x="461" y="113" fill="#f7f8f9" stroke-width="0" dy="4.4">y2</text>
+<path d="M436 183v-7h14l7 7l-7 7h-14z" />
+<text x="461" y="183" fill="#f7f8f9" stroke-width="0" dy="4.4">y3</text>
+<path d="M436 253v-7h14l7 7l-7 7h-14z" />
+<text x="461" y="253" fill="#f7f8f9" stroke-width="0" dy="4.4">y4</text>
+</g>
+<g>
+<path d="M66 103h20v40h180v100h60" />
+<path d="M266 173h60" />
+<path d="M264 171h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M86 103h40" />
+<path d="M84 101h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M66 183h20v40h200" />
+<path d="M284 221h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M86 183h40" />
+<path d="M84 181h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M326 123h-40v140h40" />
+<path d="M326 33h-100v70h100" />
+<path d="M186 103h40" />
+<path d="M224 101h5v5h-5z" stroke="none" fill="#628d30" />
+<path d="M386 43h50" />
+<path d="M386 113h50" />
+<path d="M386 183h50" />
+<path d="M386 253h50" />
+<path d="M326 53h-80v140h80" />
+<path d="M186 183h60" />
+<path d="M244 181h5v5h-5z" stroke="none" fill="#628d30" />
+</g>
+</g>
+</svg>
