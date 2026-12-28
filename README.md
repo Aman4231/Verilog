@@ -5,7 +5,7 @@ Complete collection of **27 Verilog RTL designs** (adders, subtractors, combinat
 ## Folder Structure
 
 ```text
-Verilog-Lab2-DE10-Lite/
+Verilog/
 ├── rtl/                     # 27 clean Verilog RTL modules
 ├── tb/                      # 26 Verilog testbenches ($monitor + $display)
 ├── fpga/de10_lite/          # Unified DE10-Lite Quartus project (.qpf, .qsf, wrapper)
@@ -14,7 +14,6 @@ Verilog-Lab2-DE10-Lite/
 │   ├── all_lab2_schematics.html  # Offline browsable version
 │   ├── schematics_svg/           # Individual vector SVGs
 │   └── waveforms/                # 26 VCD simulation dumps
-├── media/                   # Add your compressed FPGA demo video(s) / GIF(s) here
 ├── .gitignore
 └── README.md
 ```
@@ -67,10 +66,6 @@ Verilog-Lab2-DE10-Lite/
 3. Open **Tools → Programmer** → **Hardware Setup → USB-Blaster [USB-0]**.
 4. Program the generated `output_files/de10_lite_lab2.sof` onto the board.
 5. Flip `SW[9:5]` from `00000` to `11010` to demo every design live!
-
-## Hardware Demo Video
-
-- Add your compressed demo video to `media/demo.mp4` (keep under 25 MB for GitHub) or paste your YouTube/Release link here.
 
 ## Schematics
 
